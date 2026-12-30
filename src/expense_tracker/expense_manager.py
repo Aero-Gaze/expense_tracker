@@ -1,16 +1,10 @@
-from os import getenv
-
 import pymysql
-from dotenv import load_dotenv
-
-# Load database settings
-load_dotenv()
 
 DB_CONFIG = {
-    "host": getenv("DB_HOST", "localhost"),
-    "user": getenv("DB_USER"),
-    "password": getenv("DB_PASSWORD"),
-    "database": getenv("DB_NAME", "project_db"),
+    "host": "localhost",
+    "user": "root",
+    "password": "1234",
+    "database": "project_db",
 }
 
 
